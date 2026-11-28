@@ -22,6 +22,7 @@ A [User Guide](https://investment-dashboard-aapf.onrender.com/guide) explains th
 
 - **Backend:** Python / Flask, with historical price data from [yfinance](https://github.com/ranaroussi/yfinance)
 - **Frontend:** Vanilla HTML/CSS/JavaScript — no frameworks
+- **Shared from stevessite.com:** the site menu (`site-nav.js`, through `static/nav.js`) and, on the five reading pages (the two user guides, Methodology, What the Charts Show, Independent Windows), `reveal.js`, which fades each block up into place as it scrolls into view. Each page names its reading column with `data-root`. Upload a new `reveal.js` to stevessite.com before deploying pages that rely on it
 - **Deployment:** Render (web service + Redis for caching)
 
 ## Running locally
